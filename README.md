@@ -75,3 +75,7 @@ print(c.stats())                              # units, layers, weights
 The idea and the two primitives come from Handwired by Cheng Lou
 (<https://github.com/chenglou/handwired>). This repository is an independent
 Python reimplementation and shares no code with it.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
